@@ -58,7 +58,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     twenty.async = 1;
     twenty.src = y;
     two.parentNode.insertBefore(twenty, two);
-  })(window, document, 'script', 'https://scripts.stay22.com/letmeallez.js');`}
+  })(window, document, 'script', '/lma-test.js');`}
       </Script>
     </html>
   );
